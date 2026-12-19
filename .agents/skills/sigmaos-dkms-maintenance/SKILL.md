@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dkms-maintenance
-description: Maintain SigmaOS-dkms (sigmaos): Maintain SigmaOS-dkms implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-dkms (sigmaos): Maintain SigmaOS-dkms implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-dkms Maintenance & Parity Skill
