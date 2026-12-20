@@ -1,6 +1,6 @@
 # SigmaOS-dkms
 
-SigmaOS -dkms component.
+see docs/FUTURE_PLAN_DISTROS.md in the main.
 
 ## Overview
 
