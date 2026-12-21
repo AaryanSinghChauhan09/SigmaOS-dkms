@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -dkms component
+- **Description:** Out-of-tree kernel module manager — add/remove modules, per-kernel coverage checks, status tracking
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `dkms` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
