@@ -1,6 +1,6 @@
 # SigmaOS-dkms Component Wiki
 
-SigmaOS SigmaOS-dkms component
+Out-of-tree kernel module manager — add/remove modules, per-kernel coverage checks, status tracking
 
 ## Overview
 
