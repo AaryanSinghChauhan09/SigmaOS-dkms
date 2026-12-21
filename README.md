@@ -1,6 +1,6 @@
 # SigmaOS-dkms
 
-- **Description:** see docs/FUTURE_PLAN_DISTROS.md in the main
+- **Description:** Out-of-tree kernel module manager — add/remove modules, per-kernel coverage checks, status tracking
 - **Kind:** component
 - **Language:** Rust · **Maturity:** unknown
 - **Implementation:** Rust crate — 2 source file(s), ~355 non-empty LOC

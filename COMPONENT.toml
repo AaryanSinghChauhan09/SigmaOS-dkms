@@ -1,6 +1,6 @@
 [component]
 name = "dkms"
-description = "see docs/FUTURE_PLAN_DISTROS.md in the main"
+description = "Out-of-tree kernel module manager — add/remove modules, per-kernel coverage checks, status tracking"
 id = "sigmaos-dkms"
 kind = "component"
 license = "GPL-3.0-or-later"
