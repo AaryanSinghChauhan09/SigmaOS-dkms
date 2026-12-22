@@ -6,7 +6,7 @@ Out-of-tree kernel module manager — add/remove modules, per-kernel coverage ch
 
 SigmaOS-dkms is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-dkms`
 
 **Depends on:** (none)
 
