@@ -3,7 +3,7 @@ name = "sigmaos-dkms"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS DKMS kernel module manager (install, build, status tracking)"
+description = "Out-of-tree kernel module manager — add/remove modules, per-kernel coverage checks, status tracking"
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
