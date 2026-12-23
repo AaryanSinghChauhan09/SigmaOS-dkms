@@ -2,9 +2,9 @@
 
 - **Description:** Out-of-tree kernel module manager — add/remove modules, per-kernel coverage checks, status tracking
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~355 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-dkms`
 
 ## Quick start
