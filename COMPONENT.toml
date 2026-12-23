@@ -1,5 +1,5 @@
 [component]
-name = "dkms"
+name = "SigmaOS-dkms"
 description = "Out-of-tree kernel module manager — add/remove modules, per-kernel coverage checks, status tracking"
 id = "sigmaos-dkms"
 kind = "component"
