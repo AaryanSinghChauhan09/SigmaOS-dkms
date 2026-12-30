@@ -74,7 +74,7 @@ Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
 Depends: libc6
-Description: SigmaOS dkms
+Description: Out-of-tree kernel module manager
  SigmaOS dkms — kernel module (DKMS) manager.
 CTL
 
