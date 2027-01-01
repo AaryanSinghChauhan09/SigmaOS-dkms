@@ -2,10 +2,14 @@
 
 - **Description:** Out-of-tree kernel module manager — add/remove modules, per-kernel coverage checks, status tracking
 - **Kind:** component
-- **Language:** Rust · **Maturity:** Implemented
+- **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~355 non-empty LOC
-- **Tests:** inline/unit tests detected
+- **Tests:** inline/unit tests detected · ships a `.deb` via `scripts/build-deb.sh`
 - **Provides:** `sigmaos-dkms`
+
+## Test evidence
+
+GitHub Actions CI workflow present (.github/workflows)
 
 ## Quick start
 
@@ -13,6 +17,11 @@
 cargo build --release
 cargo run --release --
 # or install: cargo install --path .
+```
+
+```sh
+scripts/build-deb.sh        # emits ./<pkg>_<ver>_*.deb
+sudo apt install ./*.deb      # Debian-track install
 ```
 
 ## What's next
