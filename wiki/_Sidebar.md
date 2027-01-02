@@ -1,6 +1,7 @@
 ## SigmaOS-dkms
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-dkms — Development Plan
 - [dkms_Wiki](dkms_Wiki.md) — SigmaOS-dkms Component Wiki
 
 ## Fleet
