@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! CLI for sigmaos-dkms.
 
 use clap::{Parser, Subcommand, ValueEnum};
